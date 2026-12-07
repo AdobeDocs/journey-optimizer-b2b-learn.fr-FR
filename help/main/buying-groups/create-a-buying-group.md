@@ -41,4 +41,4 @@ Dans l’exemple enregistré, l’audience _Tous les comptes_ contient 39 compte
 
 Le groupe d’exemple comporte deux décideurs, mais aucun influenceur ni praticien. Avec trois rôles à contribution égale et un seuil par défaut d’un membre par rôle, son score d’exhaustivité est d’environ 33 %. L’ajout d’un autre décideur ne remplit pas les rôles manquants. Pour déterminer la couverture nécessaire, passez en revue les paramètres d’exhaustivité du modèle.
 
-Pour plus d&#39;informations, voir [_Achats de groupes_](https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-groups-overview) dans le guide d&#39;utilisation.
+Pour plus d&#39;informations, voir [_Achats de groupes_](https://experienceleague.adobe.com/fr/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-groups-overview) dans le guide d&#39;utilisation.

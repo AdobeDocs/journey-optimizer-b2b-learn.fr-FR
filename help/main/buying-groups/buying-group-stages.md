@@ -47,4 +47,4 @@ Dans les exemples de parcours, une condition de division pour **Luma Secure** à
 
 L’exemple d’événement spécifie _Luma Secure_ et _l’étape précédente : sensibilisation_, mais n’affiche pas de contrainte _Nouvelle étape_. Il ne se limite pas à une transition de la sensibilisation à l&#39;intention. Ajoutez uniquement les contraintes requises par votre scénario et ne copiez pas une date de démonstration expirée.
 
-Pour plus d’informations, voir [_Étapes d’achat de groupe_](https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-group-stages) dans le guide d’utilisation.
+Pour plus d’informations, voir [_Étapes d’achat de groupe_](https://experienceleague.adobe.com/fr/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-group-stages) dans le guide d’utilisation.
