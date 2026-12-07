@@ -20,7 +20,7 @@ Découvrez comment créer des groupes d&#39;achats dans [!DNL Adobe Journey Opti
 
 Ce tutoriel est destiné aux spécialistes marketing et aux administrateurs qui souhaitent connecter les comptes cibles aux parties prenantes appropriées et identifier les lacunes dans la couverture des rôles du groupe d’achat.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509254/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509266/?captions=fre_fr&learn=on)
 
 >[!NOTE]
 >
